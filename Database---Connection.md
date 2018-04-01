@@ -1,10 +1,10 @@
 **SQL INSTANCE DETAILS:**
 
-SQL Server Name:   pharmacool.database.windows.net
-SQL Server ID:     191.238.66.109
-Database name:     pcdb
-UserID:            pharma
-Password:          pineapplepizza1!
+* SQL Server Name:   pharmacool.database.windows.net
+* SQL Server ID:     191.238.66.109
+* Database name:     pcdb
+* UserID:            pharma
+* Password:          pineapplepizza1!
 
 
 **Instructions to Access the DB in Visual Studio 2017:**
