@@ -21,8 +21,10 @@ Password:          pineapplepizza1!
 
 ***
 
-IP WHITELISTING:
-To access the server I need to whitelist the IP address range from where you will access the DB.  Please send me through any IP addresses you will be accessing the server from.
+**IP WHITELISTING:**
+
+To access the server Simon will need to whitelist the IP address range from where you will access the DB.
+Send Simon any IP addresses you will be accessing the server from and await confirmation before attempting to connect.
 
 ***
 
