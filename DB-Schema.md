@@ -1,0 +1,1 @@
+The Sprint 1 Pharamacool DB Schema is as follows:
