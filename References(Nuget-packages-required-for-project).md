@@ -14,6 +14,7 @@ _(EDIT: MYSQL SHOULD NO LONGER BE REQUIRED. SHOULD NOT NEED MySql.Data)_
 # UI
 You will need to install the following Nuget package:
 - MaterialSkin.Net4
+
 The project should refer to the following libraries in the C# format:
 - MaterialSkin;
 - MaterialSkin.Controls
