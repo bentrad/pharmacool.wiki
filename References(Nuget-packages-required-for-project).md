@@ -1,9 +1,11 @@
 # Controller
 You will need to install the following into your references: 
- - MySql.Data.MySqlClient;
- - MySql.Data
- - MySql
+- MySql.Data
+- MySql.Web
 
+The project should refer to the following libraries in the C# format: 
+- MySql.Data.MySqlClient;   -- EDIT: MYSQL SHOULD NO LONGER BE REQUIRED.SHOULD NOT NEED THIS REFERENCE 
+- System.Data.SqlClient;
 
 
 # UI
