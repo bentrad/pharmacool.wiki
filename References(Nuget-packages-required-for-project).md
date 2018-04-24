@@ -4,7 +4,8 @@ You will need to install the following into your references:
 - MySql.Web
 
 The project should refer to the following libraries in the C# format: 
-- MySql.Data.MySqlClient;   -- EDIT: MYSQL SHOULD NO LONGER BE REQUIRED.SHOULD NOT NEED THIS REFERENCE 
+- MySql.Data.MySqlClient;   
+_(EDIT: MYSQL SHOULD NO LONGER BE REQUIRED. SHOULD NOT NEED THIS REFERENCE)_ 
 - System.Data.SqlClient;
 
 
